@@ -1,0 +1,10 @@
+{
+  "slug": "toy-slug",
+  "title": "TOY_NAME",
+  "description": "One-sentence tagline.",
+  "category": "generative",
+  "nativeNote": false,
+  "shortcuts": [{ "key": "D", "label": "Dark mode" }, { "key": "?", "label": "Shortcuts" }],
+  "faq": [],
+  "related": []
+}
